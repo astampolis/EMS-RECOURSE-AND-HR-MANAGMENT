@@ -1,0 +1,164 @@
+﻿body {
+}
+
+.project-list-table {
+    border-collapse: separate;
+    border-spacing: 0 1.2rem;
+}
+
+.link-blue {
+    text-decoration: none;
+}
+
+.link-blue:hover {
+    cursor: pointer;
+}
+
+link:hover {
+    cursor: pointer;
+}
+
+.link-red {
+    color: #F5403E;
+    text-decoration: none;
+}
+
+.link-red:hover {
+    cursor: pointer;
+    color: #dd3a38;
+} 
+
+.link-black {
+    color: #000;
+    text-decoration: none;
+}
+
+.link-black:hover {
+    cursor: pointer;
+
+}
+
+.add-button {
+    position: absolute;
+    top: 75px;
+    right: 20px;
+}
+
+.banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 125px;
+    background-image: url(../img/banner.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.img-circle{
+    height: 150px;
+    width: 150px;
+    border-radius: 150px;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 5px rgb(0, 0, 0 / 10%);
+    z-index: 1;
+}
+
+.section-login {
+    min-width: 100vh;
+    background: #e9ecef;
+}
+
+.wrap-login100 {
+    width: 40rem;
+    background: #fff;
+    border-radius: 3px;
+    overflow: hidden;
+    padding: 7.7rem 5rem 3rem 5rem;
+}
+
+.p-b-55 {
+    padding-bottom: 5.5rem;
+}
+
+.m-b-16 {
+    margin-bottom: 1.6rem;
+}
+
+.p-t-25 {
+    padding-top: 2.5rem;
+}
+
+.p-t-115 {
+    padding-top: 5rem;
+}
+
+.limiter {
+    margin: 0 auto;
+}
+
+.notfound {
+    position: relative;
+    height: 100vh;
+}
+
+.notfound .notfound-error {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.notfound-error {
+    max-width: 520px;
+    width: 100%;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.notfound .notfound-404 {
+    position: relative;
+    height: 240px;
+}
+
+.first-heading {
+    font-family: 'Cabin', sans-serif;
+    position: relative;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #262626;
+    margin: 0;
+    letter-spacing: 3px;
+    padding-left: 6px;
+}
+
+.second-heading {
+    font-family: 'Montserrat', sans-serif;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 252px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #262626;
+    margin: 0;
+    letter-spacing: -40px;
+    margin-left: -20px;
+}
+
+.digit {
+    text-shadow: -8px 0 0 #fff;
+}
+
+.third-heading {
+    font-family: 'Cabin', sans-serif;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 400;
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+    
